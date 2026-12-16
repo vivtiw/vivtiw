@@ -4,7 +4,7 @@
 <text class="t" x="28" y="38">Activity</text>
 <text class="t" x="440" y="38">Languages (public repos)</text>
 <text class="l" x="28" y="70">Contributions (last year)</text>
-<text class="v" x="380" y="70" text-anchor="end">204</text>
+<text class="v" x="380" y="70" text-anchor="end">199</text>
 <text class="l" x="28" y="96">Commits</text>
 <text class="v" x="380" y="96" text-anchor="end">12</text>
 <text class="l" x="28" y="122">Pull requests</text>
